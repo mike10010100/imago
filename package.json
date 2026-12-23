@@ -1,6 +1,6 @@
 {
   "name": "imago",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "scripts": {
     "build": "npm run build:ext && npm run build:content",
