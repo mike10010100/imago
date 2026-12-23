@@ -1,18 +1,28 @@
 {
   "manifest_version": 3,
   "name": "Imago",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Generate WCAG-compliant alt text for images via right-click.",
-  "permissions": ["contextMenus", "storage", "offscreen"],
-  "host_permissions": ["<all_urls>"],
+  "permissions": [
+    "contextMenus",
+    "storage",
+    "offscreen"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
   "background": {
     "service_worker": "service-worker.js",
     "type": "module"
   },
   "content_scripts": [
     {
-      "matches": ["<all_urls>"],
-      "js": ["content.js"],
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
       "run_at": "document_idle"
     }
   ],
