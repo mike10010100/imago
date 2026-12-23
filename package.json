@@ -15,7 +15,7 @@
   "devDependencies": {
     "@playwright/test": "latest",
     "@types/chrome": "latest",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.3.0",
     "typescript": "latest",
     "vite": "latest",
     "vitest": "latest"
